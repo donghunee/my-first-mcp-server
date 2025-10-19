@@ -1,0 +1,23 @@
+{
+	"name": "weather-mcp-server",
+	"version": "1.0.0",
+	"description": "더미 데이터를 사용하여 한국 주요 도시의 날씨 정보를 제공하는 MCP 서버",
+	"main": "index.js",
+	"module": "./src/index.ts",
+	"type": "module",
+	"scripts": {
+		"dev": "npx smithery dev",
+		"build": "npx smithery build"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "^1.18.2",
+		"@smithery/sdk": "^1.6.4",
+		"zod": "^3.25.46"
+	},
+	"devDependencies": {
+		"@smithery/cli": "^1.6.2"
+	}
+}
