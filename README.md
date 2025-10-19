@@ -1,5 +1,7 @@
 # Basic MCP Server
 
+[![smithery badge](https://smithery.ai/badge/@donghunee/my-first-mcp-server)](https://smithery.ai/server/@donghunee/my-first-mcp-server)
+
 A minimal Model Context Protocol (MCP) server demonstrating tools, resources, and prompts.
 
 Built with [Smithery SDK](https://smithery.ai/docs)
@@ -9,6 +11,14 @@ Built with [Smithery SDK](https://smithery.ai/docs)
 - **Smithery API key**: Get yours at [smithery.ai/account/api-keys](https://smithery.ai/account/api-keys)
 
 ## Getting Started
+
+### Installing via Smithery
+
+To install Weather automatically via [Smithery](https://smithery.ai/server/@donghunee/my-first-mcp-server):
+
+```bash
+npx -y @smithery/cli install @donghunee/my-first-mcp-server
+```
 
 1. Install dependencies:
    ```bash
@@ -58,4 +68,3 @@ Ready to deploy? Push your code to GitHub and deploy to Smithery:
 
 - [Smithery Docs](https://smithery.ai/docs)
 - [MCP Protocol](https://modelcontextprotocol.io)
-
